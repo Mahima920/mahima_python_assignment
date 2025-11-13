@@ -29,10 +29,6 @@ Ignore case differences.
 
 
 Write a Python program that takes a string from the user and counts the number of vowels and consonants in it.Ignore spaces and special characters.
-Example Input:
-Enter a string: Hello World
-Example Output:
-Vowels: 3  
-Consonants: 7
+
 
 
